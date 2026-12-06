@@ -3,9 +3,11 @@ import React, { useState, useEffect } from 'react';
 import { saveMedicalID, getMedicalID } from '../db/schema';
 import { BLOOD_GROUPS } from '../config/emergencyConfig';
 import { generateQRCodeSVG } from '../utils/qrCode';
-import { User, QrCode, Save, Phone, MapPin, AlertTriangle, Sparkles, CheckCircle2, ShieldCheck, Share2 } from 'lucide-react';
+import { useLang } from '../i18n/LanguageContext';
+import { User, QrCode, Save, Phone, MapPin, AlertTriangle, Sparkles, CheckCircle2, Share2 } from 'lucide-react';
 
 export default function MedicalIDForm() {
+  const { translate } = useLang();
   const [formData, setFormData] = useState({
     name: '',
     bloodGroup: 'B+',
@@ -106,14 +108,14 @@ export default function MedicalIDForm() {
         <div className="section-title-wrap">
           <User className="section-icon" />
           <div>
-            <h2>2. आपातकालीन मेडिकल ID & QR (Emergency Medical Profile)</h2>
-            <p className="subtitle">100% Offline IndexedDB Data Storage & Scannable QR for First Responders</p>
+            <h2>{translate('medIdTitle')}</h2>
+            <p className="subtitle">{translate('medIdSubtitle')}</p>
           </div>
         </div>
 
         <button className="demo-autofill-btn" onClick={handleFillDemoData}>
           <Sparkles size={16} />
-          <span>⚡ Demo Data भरें (Fill Demo)</span>
+          <span>⚡ {translate('demoFill')}</span>
         </button>
       </div>
 
@@ -122,7 +124,7 @@ export default function MedicalIDForm() {
         <form onSubmit={handleSubmit} className="id-form">
           <div className="form-row two-cols">
             <div className="form-group">
-              <label><strong>नाम (Full Name) *</strong></label>
+              <label><strong>{translate('fieldName')} *</strong></label>
               <input
                 type="text"
                 value={formData.name}
@@ -133,7 +135,7 @@ export default function MedicalIDForm() {
             </div>
 
             <div className="form-group">
-              <label><strong>ब्लड ग्रुप (Blood Group) *</strong></label>
+              <label><strong>{translate('fieldBloodGroup')} *</strong></label>
               <select
                 value={formData.bloodGroup}
                 onChange={(e) => setFormData({ ...formData, bloodGroup: e.target.value })}
@@ -147,7 +149,7 @@ export default function MedicalIDForm() {
 
           <div className="form-row two-cols">
             <div className="form-group">
-              <label><strong>आपातकालीन नंबर (Primary ICE Contact) *</strong></label>
+              <label><strong>{translate('fieldPrimaryContact')} *</strong></label>
               <input
                 type="tel"
                 value={formData.emergencyContact}
@@ -158,7 +160,7 @@ export default function MedicalIDForm() {
             </div>
 
             <div className="form-group">
-              <label><strong>द्वितीयक संपर्क (Secondary Contact)</strong></label>
+              <label><strong>{translate('fieldSecondaryContact')}</strong></label>
               <input
                 type="tel"
                 value={formData.secondaryContact}
@@ -169,7 +171,7 @@ export default function MedicalIDForm() {
           </div>
 
           <div className="form-group">
-            <label><strong>पुरानी बीमारियां (Chronic Conditions - बीपी / डायबिटीज / दिल)</strong></label>
+            <label><strong>{translate('fieldChronic')}</strong></label>
             <input
               type="text"
               value={formData.chronicConditions}
@@ -180,7 +182,7 @@ export default function MedicalIDForm() {
 
           <div className="form-row two-cols">
             <div className="form-group">
-              <label><strong>एलर्जी (Allergies - दवाएं / खाद्य)</strong></label>
+              <label><strong>{translate('fieldAllergies')}</strong></label>
               <input
                 type="text"
                 value={formData.allergies}
@@ -190,7 +192,7 @@ export default function MedicalIDForm() {
             </div>
 
             <div className="form-group">
-              <label><strong>वर्तमान दवाएं (Current Medications)</strong></label>
+              <label><strong>{translate('fieldMedications')}</strong></label>
               <input
                 type="text"
                 value={formData.medications}
@@ -202,7 +204,7 @@ export default function MedicalIDForm() {
 
           <div className="form-row two-cols">
             <div className="form-group">
-              <label><strong>अंगदाता स्थिति (Organ Donor Status)</strong></label>
+              <label><strong>{translate('fieldOrganDonor')}</strong></label>
               <select
                 value={formData.organDonor}
                 onChange={(e) => setFormData({ ...formData, organDonor: e.target.value })}
@@ -213,7 +215,7 @@ export default function MedicalIDForm() {
             </div>
 
             <div className="form-group">
-              <label><strong>ABHA / बीमा आईडी (Health ID Number)</strong></label>
+              <label><strong>{translate('fieldHealthId')}</strong></label>
               <input
                 type="text"
                 value={formData.insuranceNumber}
@@ -225,13 +227,13 @@ export default function MedicalIDForm() {
 
           <button type="submit" className="save-id-btn">
             <Save size={18} />
-            <span>ऑफ़लाइन सुरक्षित करें (Save to IndexedDB)</span>
+            <span>{translate('saveBtn')}</span>
           </button>
 
           {saved && (
             <div className="save-toast">
               <CheckCircle2 size={18} />
-              <span>Medical ID saved 100% offline to IndexedDB!</span>
+              <span>{translate('saveSuccess')}</span>
             </div>
           )}
         </form>
@@ -241,9 +243,9 @@ export default function MedicalIDForm() {
           <div className="qr-card">
             <div className="qr-header">
               <QrCode size={20} />
-              <h4>आपातकालीन QR कोड (Emergency QR)</h4>
+              <h4>{translate('qrTitle')}</h4>
             </div>
-            <p className="qr-sub">प्रथम प्रतिक्रियादाता (First Responders) कैमरा से स्कैन कर मेडिकल जानकारी देख सकते हैं।</p>
+            <p className="qr-sub">{translate('qrSub')}</p>
             
             <div className="qr-wrapper">
               {qrSvg ? (
@@ -263,12 +265,12 @@ export default function MedicalIDForm() {
           <div className="sos-box">
             <div className="sos-box-header">
               <AlertTriangle size={18} />
-              <h4>SOS आपातकालीन अलर्ट संदेश</h4>
+              <h4>{translate('sosAlertTitle')}</h4>
             </div>
 
             <button className="location-btn" onClick={handleGetLocation} disabled={loadingLocation}>
               <MapPin size={16} />
-              <span>{loadingLocation ? 'GPS प्राप्त हो रहा है...' : location ? `GPS Lat: ${location.lat}, Lng: ${location.lng}` : 'GPS लोकेशन संलग्न करें'}</span>
+              <span>{loadingLocation ? '...' : location ? `GPS Lat: ${location.lat}, Lng: ${location.lng}` : translate('attachGps')}</span>
             </button>
 
             <div className="sos-action-buttons">
@@ -279,7 +281,7 @@ export default function MedicalIDForm() {
                 className="whatsapp-sos-btn"
               >
                 <Share2 size={16} />
-                <span>WhatsApp SOS भेजें</span>
+                <span>{translate('whatsappSos')}</span>
               </a>
 
               <a
@@ -287,7 +289,7 @@ export default function MedicalIDForm() {
                 className="sms-sos-btn"
               >
                 <Phone size={16} />
-                <span>SMS SOS भेजें</span>
+                <span>{translate('smsSos')}</span>
               </a>
             </div>
           </div>

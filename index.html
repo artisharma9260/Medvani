@@ -6,21 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f172a" />
     <meta name="description" content="MedVani - Offline-First Emergency Audio Guidance & Medicine Visualizer Engine" />
-    <link rel="manifest" href="/manifest.json" />
     <title>MedVani - Offline Emergency Assistant</title>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
-    <script>
-      // Register Service Worker for 100% Offline PWA functionality
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js')
-            .then((reg) => console.log('[MedVani PWA] Service Worker registered:', reg.scope))
-            .catch((err) => console.warn('[MedVani PWA] SW Registration failed:', err));
-        });
-      }
-    </script>
   </body>
 </html>

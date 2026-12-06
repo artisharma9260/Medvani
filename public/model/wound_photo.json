@@ -1,0 +1,36 @@
+{
+ "classes": [
+  "abrasion",
+  "bruise",
+  "burn",
+  "cut_laceration",
+  "diabetic_ulcer",
+  "normal_skin",
+  "pressure_ulcer",
+  "surgical_wound",
+  "venous_ulcer"
+ ],
+ "groups": {
+  "abrasion": "acute injury",
+  "bruise": "acute injury",
+  "burn": "acute injury",
+  "cut_laceration": "acute injury",
+  "diabetic_ulcer": "chronic wound",
+  "normal_skin": "normal skin",
+  "pressure_ulcer": "chronic wound",
+  "surgical_wound": "chronic wound",
+  "venous_ulcer": "chronic wound"
+ },
+ "input": {
+  "size": 224,
+  "crop": "centre square",
+  "range": "0..1 RGB, NCHW",
+  "tta": "average the photo and its mirror image"
+ },
+ "show_threshold": 0.6,
+ "raise_urgency_threshold": 0.7,
+ "cv_accuracy": 0.723,
+ "cv_balanced_accuracy": 0.734,
+ "trained_on": "827 photos (578 unique pictures)",
+ "note": "Experimental hint only. Trained on a small public photo set; real phone photos may look different."
+}

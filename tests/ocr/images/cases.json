@@ -1,0 +1,98 @@
+[
+ {
+  "file": "rx_clean.jpg",
+  "expect": [
+   "azithral",
+   "1-0-0",
+   "3 days",
+   "pan",
+   "dolo"
+  ],
+  "note": "clean typed prescription"
+ },
+ {
+  "file": "rx_photo.jpg",
+  "expect": [
+   "azithral",
+   "1-0-0",
+   "pan",
+   "dolo"
+  ],
+  "note": "phone photo: tilt, blur, shadow, noise"
+ },
+ {
+  "file": "rx_lowres.jpg",
+  "expect": [
+   "azithral",
+   "pan",
+   "dolo"
+  ],
+  "note": "low resolution / small text"
+ },
+ {
+  "file": "rx_dark.jpg",
+  "expect": [
+   "azithral",
+   "pan",
+   "dolo"
+  ],
+  "note": "low light"
+ },
+ {
+  "file": "rx_ocrnoise.jpg",
+  "expect": [
+   "cetzine",
+   "0-0-1",
+   "ascoril",
+   "omez"
+  ],
+  "note": "brands + abbreviations"
+ },
+ {
+  "file": "strip_clean.jpg",
+  "expect": [
+   "dolo",
+   "paracetamol",
+   "650",
+   "08/2027"
+  ],
+  "note": "strip front, foil texture"
+ },
+ {
+  "file": "strip_glare.jpg",
+  "expect": [
+   "dolo",
+   "paracetamol",
+   "650"
+  ],
+  "note": "strip with glare, tilt"
+ },
+ {
+  "file": "strip_augmentin.jpg",
+  "expect": [
+   "augmentin",
+   "amoxicillin",
+   "03/2025"
+  ],
+  "note": "box label, shadow, EXPIRED"
+ },
+ {
+  "file": "strip_clutter.jpg",
+  "expect": [
+   "pan",
+   "pantoprazole",
+   "40",
+   "11/2026"
+  ],
+  "note": "strip on cluttered table, 12 deg tilt"
+ },
+ {
+  "file": "strip_ocrerr.jpg",
+  "expect": [
+   "crocin",
+   "paracetamol",
+   "500"
+  ],
+  "note": "blurry + low-res strip (fuzzy-match test)"
+ }
+]

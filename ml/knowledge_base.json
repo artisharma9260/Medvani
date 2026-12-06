@@ -1,0 +1,1845 @@
+{
+  "_readme": "Editable source of truth for the symptom checker. A doctor/faculty can review and edit this file; then run: python ml/train_model.py",
+  "symptoms": [
+    [
+      "fever",
+      "Fever",
+      "बुखार"
+    ],
+    [
+      "high_fever",
+      "High fever (102°F / 39°C or more)",
+      "तेज़ बुखार (102°F से ज़्यादा)"
+    ],
+    [
+      "chills",
+      "Chills / shivering",
+      "कंपकंपी / ठंड लगना"
+    ],
+    [
+      "headache",
+      "Headache",
+      "सिरदर्द"
+    ],
+    [
+      "cough",
+      "Cough",
+      "खांसी"
+    ],
+    [
+      "wet_cough",
+      "Cough with phlegm",
+      "बलगम वाली खांसी"
+    ],
+    [
+      "sore_throat",
+      "Sore throat",
+      "गले में दर्द"
+    ],
+    [
+      "painful_swallowing",
+      "Pain while swallowing",
+      "निगलने में दर्द"
+    ],
+    [
+      "runny_nose",
+      "Runny nose",
+      "बहती नाक"
+    ],
+    [
+      "sneezing",
+      "Sneezing",
+      "छींकें"
+    ],
+    [
+      "body_ache",
+      "Body ache",
+      "बदन दर्द"
+    ],
+    [
+      "fatigue",
+      "Tiredness / weakness",
+      "थकान / कमज़ोरी"
+    ],
+    [
+      "nausea",
+      "Nausea",
+      "मतली"
+    ],
+    [
+      "vomiting",
+      "Vomiting",
+      "उल्टी"
+    ],
+    [
+      "diarrhea",
+      "Loose motions",
+      "दस्त"
+    ],
+    [
+      "stomach_pain",
+      "Stomach pain",
+      "पेट दर्द"
+    ],
+    [
+      "burning_stomach",
+      "Burning in stomach / sour belching",
+      "पेट में जलन / खट्टी डकार"
+    ],
+    [
+      "bloating",
+      "Bloated stomach / gas",
+      "पेट फूलना / गैस"
+    ],
+    [
+      "constipation",
+      "Constipation",
+      "कब्ज़"
+    ],
+    [
+      "blood_in_stool",
+      "Blood in stool",
+      "मल में खून"
+    ],
+    [
+      "chest_pain",
+      "Chest pain or pressure",
+      "सीने में दर्द या दबाव"
+    ],
+    [
+      "breathlessness",
+      "Difficulty breathing",
+      "साँस लेने में तकलीफ़"
+    ],
+    [
+      "wheezing",
+      "Wheezing (whistling breath)",
+      "साँस में घरघराहट"
+    ],
+    [
+      "palpitations",
+      "Racing heartbeat",
+      "दिल की तेज़ धड़कन"
+    ],
+    [
+      "dizziness",
+      "Dizziness",
+      "चक्कर आना"
+    ],
+    [
+      "fainting",
+      "Fainting / unconscious",
+      "बेहोशी"
+    ],
+    [
+      "sweating",
+      "Heavy sweating",
+      "बहुत पसीना"
+    ],
+    [
+      "cold_clammy_skin",
+      "Cold, clammy skin",
+      "ठंडी, चिपचिपी त्वचा"
+    ],
+    [
+      "arm_or_jaw_pain",
+      "Pain in arm or jaw",
+      "बाँह या जबड़े में दर्द"
+    ],
+    [
+      "skin_rash",
+      "Skin rash",
+      "त्वचा पर दाने"
+    ],
+    [
+      "itching",
+      "Itching",
+      "खुजली"
+    ],
+    [
+      "hives",
+      "Raised itchy welts (hives)",
+      "पित्ती (उभरे चकत्ते)"
+    ],
+    [
+      "swelling_face_lips",
+      "Swelling of face, lips or tongue",
+      "चेहरे, होंठ या जीभ में सूजन"
+    ],
+    [
+      "joint_pain",
+      "Joint pain",
+      "जोड़ों में दर्द"
+    ],
+    [
+      "back_pain",
+      "Back pain",
+      "पीठ दर्द"
+    ],
+    [
+      "muscle_pain",
+      "Muscle pain / strain",
+      "मांसपेशियों में दर्द"
+    ],
+    [
+      "burning_urination",
+      "Burning while urinating",
+      "पेशाब में जलन"
+    ],
+    [
+      "frequent_urination",
+      "Passing urine very often",
+      "बार-बार पेशाब"
+    ],
+    [
+      "ear_pain",
+      "Ear pain",
+      "कान दर्द"
+    ],
+    [
+      "eye_redness",
+      "Red eye",
+      "आँख लाल होना"
+    ],
+    [
+      "eye_discharge",
+      "Eye watering / sticky discharge",
+      "आँख से पानी / गीद"
+    ],
+    [
+      "toothache",
+      "Toothache",
+      "दांत दर्द"
+    ],
+    [
+      "stiff_neck",
+      "Stiff neck",
+      "गर्दन अकड़ना"
+    ],
+    [
+      "light_sensitivity",
+      "Light hurts the eyes",
+      "रोशनी से आँखों में तकलीफ़"
+    ],
+    [
+      "confusion",
+      "Confusion / unusual drowsiness",
+      "भ्रम / अजीब सुस्ती"
+    ],
+    [
+      "slurred_speech",
+      "Slurred or difficult speech",
+      "बोलने में लड़खड़ाहट"
+    ],
+    [
+      "weakness_one_side",
+      "Weakness or numbness on one side",
+      "एक तरफ़ कमज़ोरी या सुन्नपन"
+    ],
+    [
+      "facial_droop",
+      "Face drooping on one side",
+      "चेहरा एक तरफ़ टेढ़ा"
+    ],
+    [
+      "vision_blur",
+      "Blurred vision",
+      "धुंधला दिखना"
+    ],
+    [
+      "severe_bleeding",
+      "Heavy bleeding that will not stop",
+      "बहुत ज़्यादा खून जो रुक नहीं रहा"
+    ],
+    [
+      "minor_bleeding",
+      "Small cut with light bleeding",
+      "छोटा कट, हल्का खून"
+    ],
+    [
+      "wound_pain",
+      "Pain at a wound / injury",
+      "घाव / चोट में दर्द"
+    ],
+    [
+      "wound_redness_swelling",
+      "Wound red, warm or swollen",
+      "घाव लाल, गर्म या सूजा हुआ"
+    ],
+    [
+      "pus_from_wound",
+      "Pus from a wound",
+      "घाव से मवाद"
+    ],
+    [
+      "burn_blisters",
+      "Burn with blisters or redness",
+      "जलने से छाले या लाली"
+    ],
+    [
+      "pain_behind_eyes",
+      "Pain behind the eyes",
+      "आँखों के पीछे दर्द"
+    ],
+    [
+      "right_lower_abdomen_pain",
+      "Pain in lower right belly",
+      "पेट में नीचे दाहिनी तरफ़ दर्द"
+    ],
+    [
+      "loss_of_appetite",
+      "Loss of appetite",
+      "भूख न लगना"
+    ],
+    [
+      "mouth_ulcer",
+      "Mouth ulcers",
+      "मुँह में छाले"
+    ],
+    [
+      "hot_dry_skin",
+      "Hot, dry skin (after heat exposure)",
+      "गर्म, सूखी त्वचा (गर्मी में रहने के बाद)"
+    ],
+    [
+      "excessive_thirst",
+      "Very thirsty",
+      "बहुत प्यास"
+    ],
+    [
+      "dry_mouth",
+      "Dry mouth",
+      "मुँह सूखना"
+    ],
+    [
+      "dark_urine",
+      "Dark yellow urine",
+      "गहरे पीले रंग का पेशाब"
+    ]
+  ],
+  "red_flags": {
+    "single": [
+      "chest_pain",
+      "breathlessness",
+      "fainting",
+      "confusion",
+      "slurred_speech",
+      "weakness_one_side",
+      "facial_droop",
+      "swelling_face_lips",
+      "severe_bleeding",
+      "right_lower_abdomen_pain",
+      "wheezing"
+    ],
+    "combos": [
+      {
+        "all": [
+          "stiff_neck"
+        ],
+        "any": [
+          "fever",
+          "high_fever",
+          "light_sensitivity",
+          "headache"
+        ]
+      },
+      {
+        "all": [
+          "hot_dry_skin"
+        ],
+        "any": [
+          "high_fever",
+          "headache",
+          "dizziness",
+          "nausea"
+        ]
+      }
+    ]
+  },
+  "meds": {
+    "paracetamol": {
+      "en": "Paracetamol",
+      "hi": "पैरासिटामोल",
+      "purpose": {
+        "en": "Lowers fever and relieves mild pain",
+        "hi": "बुखार और हल्का दर्द कम करता है"
+      },
+      "avoid_if": [
+        "allergy:paracetamol",
+        "condition:liver"
+      ],
+      "ask_doctor_if": [
+        "age:under5",
+        "pregnancy"
+      ],
+      "for_symptoms": [
+        "fever",
+        "high_fever",
+        "headache",
+        "body_ache",
+        "muscle_pain",
+        "joint_pain",
+        "back_pain",
+        "toothache",
+        "ear_pain",
+        "sore_throat",
+        "painful_swallowing",
+        "wound_pain",
+        "pain_behind_eyes"
+      ]
+    },
+    "ors": {
+      "en": "ORS (oral rehydration solution)",
+      "hi": "ORS (इलेक्ट्रॉल घोल)",
+      "purpose": {
+        "en": "Replaces water and salts lost in diarrhoea, vomiting or fever",
+        "hi": "दस्त, उल्टी या बुखार में खोया पानी और नमक लौटाता है"
+      },
+      "avoid_if": [],
+      "ask_doctor_if": [
+        "condition:kidney",
+        "age:under2"
+      ],
+      "for_symptoms": [
+        "diarrhea",
+        "vomiting",
+        "excessive_thirst",
+        "dry_mouth",
+        "dark_urine",
+        "dizziness"
+      ]
+    },
+    "ibuprofen": {
+      "en": "Ibuprofen",
+      "hi": "आइबुप्रोफेन",
+      "purpose": {
+        "en": "Relieves pain and swelling",
+        "hi": "दर्द और सूजन कम करता है"
+      },
+      "avoid_if": [
+        "allergy:nsaid",
+        "condition:ulcer",
+        "condition:kidney",
+        "condition:asthma",
+        "condition:heart",
+        "condition:bloodthinner",
+        "pregnancy"
+      ],
+      "ask_doctor_if": [
+        "condition:hypertension",
+        "age:under12",
+        "age:over65"
+      ],
+      "for_symptoms": [
+        "headache",
+        "body_ache",
+        "muscle_pain",
+        "joint_pain",
+        "back_pain",
+        "toothache"
+      ]
+    },
+    "antacid": {
+      "en": "Antacid (aluminium/magnesium hydroxide)",
+      "hi": "एंटासिड (एल्युमिनियम/मैग्नीशियम हाइड्रॉक्साइड)",
+      "purpose": {
+        "en": "Neutralises stomach acid for quick relief",
+        "hi": "पेट का एसिड कम करके जल्दी आराम देता है"
+      },
+      "avoid_if": [],
+      "ask_doctor_if": [
+        "condition:kidney",
+        "age:under12"
+      ],
+      "for_symptoms": [
+        "burning_stomach",
+        "bloating"
+      ]
+    },
+    "cetirizine": {
+      "en": "Cetirizine",
+      "hi": "सेटिरिज़िन",
+      "purpose": {
+        "en": "Eases sneezing, itching and allergic rash (may cause drowsiness)",
+        "hi": "छींक, खुजली और एलर्जी के दाने में आराम (नींद आ सकती है)"
+      },
+      "avoid_if": [
+        "allergy:antihistamine"
+      ],
+      "ask_doctor_if": [
+        "pregnancy",
+        "age:under6",
+        "condition:kidney",
+        "condition:liver"
+      ],
+      "for_symptoms": [
+        "sneezing",
+        "runny_nose",
+        "itching",
+        "skin_rash",
+        "hives"
+      ]
+    },
+    "calamine": {
+      "en": "Calamine lotion (on the skin)",
+      "hi": "कैलामाइन लोशन (त्वचा पर)",
+      "purpose": {
+        "en": "Soothes itchy skin",
+        "hi": "खुजली वाली त्वचा को शांत करता है"
+      },
+      "avoid_if": [],
+      "ask_doctor_if": [
+        "age:under2"
+      ],
+      "for_symptoms": [
+        "itching",
+        "skin_rash",
+        "hives"
+      ]
+    },
+    "povidone": {
+      "en": "Povidone-iodine antiseptic (on the skin)",
+      "hi": "पोविडोन-आयोडीन एंटीसेप्टिक (त्वचा पर)",
+      "purpose": {
+        "en": "Cleans a small cut to prevent infection",
+        "hi": "छोटे कट को साफ़ करके संक्रमण से बचाता है"
+      },
+      "avoid_if": [
+        "allergy:iodine"
+      ],
+      "ask_doctor_if": [
+        "pregnancy",
+        "age:under2"
+      ],
+      "for_symptoms": [
+        "minor_bleeding",
+        "wound_pain"
+      ]
+    },
+    "isabgol": {
+      "en": "Isabgol (psyllium husk) with plenty of water",
+      "hi": "इसबगोल (खूब पानी के साथ)",
+      "purpose": {
+        "en": "Softens stool and eases constipation",
+        "hi": "मल नरम करके कब्ज़ में आराम देता है"
+      },
+      "avoid_if": [],
+      "ask_doctor_if": [
+        "condition:kidney"
+      ],
+      "for_symptoms": [
+        "constipation"
+      ]
+    }
+  },
+  "drug_classes": {
+    "paracetamol": {
+      "aliases": [
+        "paracetamol",
+        "acetaminophen",
+        "crocin",
+        "dolo",
+        "calpol",
+        "pcm",
+        "पैरासिटामोल"
+      ],
+      "label": {
+        "en": "Paracetamol",
+        "hi": "पैरासिटामोल"
+      },
+      "allergy_class": "paracetamol",
+      "contains_paracetamol": true
+    },
+    "combiflam": {
+      "aliases": [
+        "combiflam"
+      ],
+      "label": {
+        "en": "Ibuprofen + Paracetamol",
+        "hi": "आइबुप्रोफेन + पैरासिटामोल"
+      },
+      "allergy_class": "nsaid",
+      "nsaid": true,
+      "contains_paracetamol": true
+    },
+    "ibuprofen": {
+      "aliases": [
+        "ibuprofen",
+        "brufen",
+        "ibugesic",
+        "आइबुप्रोफेन"
+      ],
+      "label": {
+        "en": "Ibuprofen (NSAID)",
+        "hi": "आइबुप्रोफेन (NSAID)"
+      },
+      "allergy_class": "nsaid",
+      "nsaid": true
+    },
+    "diclofenac": {
+      "aliases": [
+        "diclofenac",
+        "voveran",
+        "volini"
+      ],
+      "label": {
+        "en": "Diclofenac (NSAID)",
+        "hi": "डाइक्लोफेनैक (NSAID)"
+      },
+      "allergy_class": "nsaid",
+      "nsaid": true
+    },
+    "aspirin": {
+      "aliases": [
+        "aspirin",
+        "disprin",
+        "ecosprin"
+      ],
+      "label": {
+        "en": "Aspirin (NSAID)",
+        "hi": "एस्पिरिन (NSAID)"
+      },
+      "allergy_class": "nsaid",
+      "nsaid": true
+    },
+    "penicillin": {
+      "aliases": [
+        "amoxicillin",
+        "amoxycillin",
+        "augmentin",
+        "ampicillin",
+        "penicillin",
+        "mox"
+      ],
+      "label": {
+        "en": "Penicillin-type antibiotic",
+        "hi": "पेनिसिलिन प्रकार की एंटीबायोटिक"
+      },
+      "allergy_class": "penicillin"
+    },
+    "macrolide": {
+      "aliases": [
+        "azithromycin",
+        "azithral",
+        "azee",
+        "clarithromycin"
+      ],
+      "label": {
+        "en": "Macrolide antibiotic",
+        "hi": "मैक्रोलाइड एंटीबायोटिक"
+      },
+      "allergy_class": "macrolide"
+    },
+    "quinolone": {
+      "aliases": [
+        "ciprofloxacin",
+        "cipro",
+        "levofloxacin",
+        "ofloxacin",
+        "norfloxacin"
+      ],
+      "label": {
+        "en": "Fluoroquinolone antibiotic",
+        "hi": "फ्लोरोक्विनोलोन एंटीबायोटिक"
+      },
+      "allergy_class": "quinolone",
+      "avoid_pregnancy": true
+    },
+    "doxycycline": {
+      "aliases": [
+        "doxycycline",
+        "doxy"
+      ],
+      "label": {
+        "en": "Doxycycline antibiotic",
+        "hi": "डॉक्सीसाइक्लिन एंटीबायोटिक"
+      },
+      "allergy_class": "doxycycline",
+      "avoid_pregnancy": true
+    },
+    "antihistamine": {
+      "aliases": [
+        "cetirizine",
+        "levocetirizine",
+        "cetzine",
+        "okacet",
+        "montair lc",
+        "antihistamine",
+        "zyncet",
+        "alerid"
+      ],
+      "label": {
+        "en": "Antihistamine",
+        "hi": "एंटीहिस्टामिन"
+      },
+      "allergy_class": "antihistamine"
+    },
+    "acid_reducer": {
+      "aliases": [
+        "pantoprazole",
+        "pan-40",
+        "pan 40",
+        "pantop",
+        "omeprazole",
+        "omez",
+        "ranitidine",
+        "rabeprazole"
+      ],
+      "label": {
+        "en": "Acid reducer",
+        "hi": "एसिड कम करने वाली दवा"
+      },
+      "allergy_class": "acid_reducer"
+    },
+    "metformin": {
+      "aliases": [
+        "metformin",
+        "glycomet"
+      ],
+      "label": {
+        "en": "Metformin (diabetes)",
+        "hi": "मेटफॉर्मिन (डायबिटीज़)"
+      },
+      "allergy_class": "metformin",
+      "avoid_kidney": true
+    },
+    "bp_medicine": {
+      "aliases": [
+        "amlodipine",
+        "telmisartan",
+        "losartan",
+        "atenolol",
+        "metoprolol"
+      ],
+      "label": {
+        "en": "Blood-pressure medicine",
+        "hi": "ब्लड प्रेशर की दवा"
+      },
+      "allergy_class": "bp_medicine"
+    },
+    "statin": {
+      "aliases": [
+        "atorvastatin",
+        "rosuvastatin"
+      ],
+      "label": {
+        "en": "Cholesterol medicine",
+        "hi": "कोलेस्ट्रॉल की दवा"
+      },
+      "allergy_class": "statin"
+    },
+    "montelukast": {
+      "aliases": [
+        "montelukast"
+      ],
+      "label": {
+        "en": "Montelukast",
+        "hi": "मॉन्टेलुकास्ट"
+      },
+      "allergy_class": "montelukast"
+    },
+    "mefenamic": {
+      "aliases": [],
+      "label": {
+        "en": "Mefenamic acid (NSAID)",
+        "hi": "मेफेनैमिक एसिड (NSAID)"
+      },
+      "allergy_class": "nsaid",
+      "nsaid": true
+    },
+    "cephalosporin": {
+      "aliases": [],
+      "label": {
+        "en": "Cephalosporin antibiotic",
+        "hi": "सेफैलोस्पोरिन एंटीबायोटिक"
+      },
+      "allergy_class": "cephalosporin"
+    },
+    "nitroimidazole": {
+      "aliases": [],
+      "label": {
+        "en": "Metronidazole-type antibiotic",
+        "hi": "मेट्रोनिडाज़ोल प्रकार की दवा"
+      },
+      "allergy_class": "nitroimidazole"
+    },
+    "antacid": {
+      "aliases": [],
+      "label": {
+        "en": "Antacid",
+        "hi": "एंटासिड"
+      },
+      "allergy_class": "antacid"
+    },
+    "antiemetic": {
+      "aliases": [],
+      "label": {
+        "en": "Anti-sickness medicine",
+        "hi": "उल्टी रोकने की दवा"
+      },
+      "allergy_class": "antiemetic"
+    },
+    "antispasmodic": {
+      "aliases": [],
+      "label": {
+        "en": "Stomach-cramp medicine",
+        "hi": "पेट की ऐंठन की दवा"
+      },
+      "allergy_class": "antispasmodic"
+    },
+    "antidiabetic": {
+      "aliases": [],
+      "label": {
+        "en": "Diabetes medicine",
+        "hi": "डायबिटीज़ की दवा"
+      },
+      "allergy_class": "antidiabetic"
+    },
+    "antiplatelet": {
+      "aliases": [],
+      "label": {
+        "en": "Blood-thinning medicine (antiplatelet)",
+        "hi": "खून पतला करने वाली दवा"
+      },
+      "allergy_class": "antiplatelet"
+    },
+    "thyroid": {
+      "aliases": [],
+      "label": {
+        "en": "Thyroid medicine",
+        "hi": "थायरॉइड की दवा"
+      },
+      "allergy_class": "thyroid"
+    },
+    "cold_combo": {
+      "aliases": [],
+      "label": {
+        "en": "Cold & flu combination (contains paracetamol)",
+        "hi": "सर्दी-ज़ुकाम की कॉम्बिनेशन दवा (पैरासिटामोल सहित)"
+      },
+      "allergy_class": "paracetamol",
+      "contains_paracetamol": true
+    },
+    "cough_syrup": {
+      "aliases": [],
+      "label": {
+        "en": "Cough syrup",
+        "hi": "खांसी का सिरप"
+      },
+      "allergy_class": "cough_syrup"
+    },
+    "supplement": {
+      "aliases": [],
+      "label": {
+        "en": "Vitamin / mineral supplement",
+        "hi": "विटामिन / मिनरल सप्लीमेंट"
+      },
+      "allergy_class": "supplement"
+    },
+    "antiseptic": {
+      "aliases": [],
+      "label": {
+        "en": "Antiseptic / wound ointment",
+        "hi": "एंटीसेप्टिक / घाव की दवा"
+      },
+      "allergy_class": "antiseptic"
+    },
+    "ors": {
+      "aliases": [],
+      "label": {
+        "en": "Oral rehydration salts",
+        "hi": "ओआरएस"
+      },
+      "allergy_class": "ors"
+    }
+  },
+  "allergy_synonyms": {
+    "nsaid": [
+      "aspirin",
+      "brufen",
+      "combiflam",
+      "diclofenac",
+      "disprin",
+      "ecosprin",
+      "ibuprofen",
+      "mefenamic",
+      "meftal",
+      "nsaid",
+      "pain killer",
+      "painkiller",
+      "voveran"
+    ],
+    "penicillin": [
+      "penicillin",
+      "amoxicillin",
+      "amoxycillin",
+      "ampicillin",
+      "augmentin",
+      "पेनिसिलिन"
+    ],
+    "paracetamol": [
+      "paracetamol",
+      "acetaminophen",
+      "crocin",
+      "dolo",
+      "पैरासिटामोल"
+    ],
+    "antihistamine": [
+      "antihistamine",
+      "cetirizine",
+      "levocetirizine"
+    ],
+    "iodine": [
+      "iodine",
+      "betadine",
+      "povidone"
+    ],
+    "macrolide": [
+      "macrolide",
+      "azithromycin",
+      "clarithromycin"
+    ],
+    "quinolone": [
+      "quinolone",
+      "ciprofloxacin",
+      "levofloxacin",
+      "ofloxacin"
+    ],
+    "doxycycline": [
+      "doxycycline",
+      "tetracycline"
+    ],
+    "cephalosporin": [
+      "cephalosporin",
+      "cefixime",
+      "ceftriaxone",
+      "cefuroxime",
+      "cefpodoxime",
+      "zifi",
+      "taxim"
+    ],
+    "nitroimidazole": [
+      "metronidazole",
+      "tinidazole",
+      "flagyl",
+      "metrogyl"
+    ]
+  },
+  "condition_keywords": {
+    "ulcer": [
+      "ulcer",
+      "gastritis",
+      "peptic",
+      "अल्सर"
+    ],
+    "kidney": [
+      "kidney",
+      "renal",
+      "ckd",
+      "किडनी",
+      "गुर्दे"
+    ],
+    "liver": [
+      "liver",
+      "hepatitis",
+      "cirrhosis",
+      "jaundice",
+      "लिवर",
+      "जिगर"
+    ],
+    "asthma": [
+      "asthma",
+      "copd",
+      "wheez",
+      "दमा",
+      "अस्थमा"
+    ],
+    "hypertension": [
+      "hypertension",
+      "high blood pressure",
+      "high bp",
+      "bp",
+      "ब्लड प्रेशर"
+    ],
+    "diabetes": [
+      "diabetes",
+      "diabetic",
+      "sugar",
+      "शुगर",
+      "डायबिटीज"
+    ],
+    "heart": [
+      "heart",
+      "cardiac",
+      "angina",
+      "stent",
+      "bypass",
+      "हार्ट",
+      "दिल"
+    ],
+    "bloodthinner": [
+      "warfarin",
+      "clopidogrel",
+      "blood thinner",
+      "heparin",
+      "apixaban",
+      "rivaroxaban"
+    ],
+    "pregnancy": [
+      "pregnan",
+      "गर्भ"
+    ]
+  },
+  "conditions": [
+    {
+      "id": "common_cold",
+      "en": "Common cold",
+      "hi": "सामान्य सर्दी-ज़ुकाम",
+      "urgency": "home_care",
+      "core": [
+        "runny_nose",
+        "sneezing",
+        "sore_throat",
+        "cough"
+      ],
+      "optional": [
+        "fever",
+        "body_ache",
+        "fatigue",
+        "headache"
+      ],
+      "meds": [
+        "paracetamol"
+      ],
+      "advice": {
+        "en": "Rest, drink warm fluids, take steam, and gargle with warm salt water.",
+        "hi": "आराम करें, गुनगुना पानी/तरल लें, भाप लें और गुनगुने नमक के पानी से गरारे करें।"
+      },
+      "see_doctor_if": {
+        "en": "Fever lasts more than 3 days, breathing becomes difficult, or symptoms last over 10 days.",
+        "hi": "बुखार 3 दिन से ज़्यादा रहे, साँस लेने में तकलीफ़ हो, या लक्षण 10 दिन से ज़्यादा रहें।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "viral_fever_flu",
+      "en": "Viral fever / flu",
+      "hi": "वायरल बुखार / फ्लू",
+      "urgency": "home_care",
+      "core": [
+        "fever",
+        "body_ache",
+        "chills",
+        "fatigue"
+      ],
+      "optional": [
+        "headache",
+        "cough",
+        "sore_throat",
+        "runny_nose"
+      ],
+      "meds": [
+        "paracetamol",
+        "ors"
+      ],
+      "advice": {
+        "en": "Rest, drink plenty of fluids, and keep a record of the fever.",
+        "hi": "आराम करें, खूब तरल पदार्थ पिएं और बुखार का रिकॉर्ड रखें।"
+      },
+      "see_doctor_if": {
+        "en": "Fever lasts more than 3 days, goes above 103°F, or there is a rash, severe headache or vomiting.",
+        "hi": "बुखार 3 दिन से ज़्यादा रहे, 103°F से ऊपर जाए, या दाने, तेज़ सिरदर्द या उल्टी हो।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "throat_infection",
+      "en": "Throat infection",
+      "hi": "गले का संक्रमण",
+      "urgency": "home_care",
+      "core": [
+        "sore_throat",
+        "painful_swallowing",
+        "fever"
+      ],
+      "optional": [
+        "headache",
+        "body_ache",
+        "cough"
+      ],
+      "meds": [
+        "paracetamol"
+      ],
+      "advice": {
+        "en": "Gargle with warm salt water, drink warm fluids, and rest your voice.",
+        "hi": "गुनगुने नमक के पानी से गरारे करें, गर्म तरल लें और आवाज़ को आराम दें।"
+      },
+      "see_doctor_if": {
+        "en": "Pain lasts over 3 days, you cannot swallow, or there is high fever.",
+        "hi": "दर्द 3 दिन से ज़्यादा रहे, निगल न पाएं, या तेज़ बुखार हो।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "gastroenteritis",
+      "en": "Stomach infection (loose motions)",
+      "hi": "पेट का संक्रमण (दस्त)",
+      "urgency": "home_care",
+      "core": [
+        "diarrhea",
+        "vomiting",
+        "stomach_pain"
+      ],
+      "optional": [
+        "nausea",
+        "fever",
+        "fatigue",
+        "dry_mouth"
+      ],
+      "meds": [
+        "ors",
+        "paracetamol"
+      ],
+      "advice": {
+        "en": "Take ORS in small sips often, eat light food, and wash hands well.",
+        "hi": "ORS थोड़ा-थोड़ा बार-बार पिएं, हल्का खाना खाएं और हाथ अच्छे से धोएं।"
+      },
+      "see_doctor_if": {
+        "en": "There is blood in stool, loose motions last over 2 days, a child or elderly person is weak, or no urine for 8 hours.",
+        "hi": "मल में खून हो, दस्त 2 दिन से ज़्यादा रहें, बच्चा या बुज़ुर्ग कमज़ोर हो, या 8 घंटे पेशाब न आए।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "dehydration",
+      "en": "Dehydration",
+      "hi": "शरीर में पानी की कमी",
+      "urgency": "home_care",
+      "core": [
+        "excessive_thirst",
+        "dry_mouth",
+        "dizziness"
+      ],
+      "optional": [
+        "fatigue",
+        "dark_urine",
+        "headache"
+      ],
+      "meds": [
+        "ors"
+      ],
+      "advice": {
+        "en": "Sit in the shade and sip ORS or water slowly.",
+        "hi": "छाँव में बैठें और ORS या पानी धीरे-धीरे पिएं।"
+      },
+      "see_doctor_if": {
+        "en": "You feel confused, faint, or cannot keep fluids down.",
+        "hi": "भ्रम हो, बेहोशी लगे, या तरल पदार्थ पेट में न रुकें।"
+      },
+      "prior": 0.6
+    },
+    {
+      "id": "acidity",
+      "en": "Acidity / gas",
+      "hi": "एसिडिटी / गैस",
+      "urgency": "home_care",
+      "core": [
+        "burning_stomach",
+        "bloating"
+      ],
+      "optional": [
+        "nausea",
+        "stomach_pain"
+      ],
+      "meds": [
+        "antacid"
+      ],
+      "advice": {
+        "en": "Eat small meals, avoid spicy and oily food, and do not lie down right after eating.",
+        "hi": "थोड़ा-थोड़ा खाएं, तीखा-तैलीय खाना न खाएं और खाने के तुरंत बाद न लेटें।"
+      },
+      "see_doctor_if": {
+        "en": "Pain spreads to the chest, arm or jaw, there is black stool, or it keeps coming back.",
+        "hi": "दर्द सीने, बाँह या जबड़े तक फैले, काला मल आए, या बार-बार हो।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "constipation",
+      "en": "Constipation",
+      "hi": "कब्ज़",
+      "urgency": "home_care",
+      "core": [
+        "constipation",
+        "stomach_pain",
+        "bloating"
+      ],
+      "optional": [
+        "nausea"
+      ],
+      "meds": [
+        "isabgol"
+      ],
+      "advice": {
+        "en": "Drink more water, eat fibre (fruits, vegetables, whole grains), and walk daily.",
+        "hi": "ज़्यादा पानी पिएं, फाइबर (फल, सब्ज़ी, साबुत अनाज) खाएं और रोज़ टहलें।"
+      },
+      "see_doctor_if": {
+        "en": "There is severe pain, vomiting, blood in stool, or it lasts over a week.",
+        "hi": "तेज़ दर्द, उल्टी या मल में खून हो, या एक हफ़्ते से ज़्यादा रहे।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "allergic_rhinitis",
+      "en": "Allergic cold (hay fever)",
+      "hi": "एलर्जी वाला ज़ुकाम",
+      "urgency": "home_care",
+      "core": [
+        "sneezing",
+        "runny_nose",
+        "itching"
+      ],
+      "optional": [
+        "eye_redness",
+        "eye_discharge"
+      ],
+      "meds": [
+        "cetirizine"
+      ],
+      "advice": {
+        "en": "Avoid dust and known triggers, and wash your face and nose with clean water.",
+        "hi": "धूल और जाने-पहचाने कारणों से बचें, चेहरा और नाक साफ़ पानी से धोएं।"
+      },
+      "see_doctor_if": {
+        "en": "You have wheezing or breathing trouble, or symptoms last more than 2 weeks.",
+        "hi": "घरघराहट या साँस की तकलीफ़ हो, या लक्षण 2 हफ़्ते से ज़्यादा रहें।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "skin_allergy",
+      "en": "Skin allergy / rash",
+      "hi": "त्वचा की एलर्जी / दाने",
+      "urgency": "home_care",
+      "core": [
+        "skin_rash",
+        "itching"
+      ],
+      "optional": [
+        "hives"
+      ],
+      "meds": [
+        "cetirizine",
+        "calamine"
+      ],
+      "advice": {
+        "en": "Avoid scratching, wash with cool water, and stay away from the likely cause.",
+        "hi": "खुजलाएं नहीं, ठंडे पानी से धोएं और संभावित कारण से दूर रहें।"
+      },
+      "see_doctor_if": {
+        "en": "Rash spreads fast, comes with fever, or there is any swelling of face or lips (go to emergency).",
+        "hi": "दाने तेज़ी से फैलें, बुखार हो, या चेहरे/होंठ पर सूजन हो (तुरंत इमरजेंसी)।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "headache_migraine",
+      "en": "Headache / migraine",
+      "hi": "सिरदर्द / माइग्रेन",
+      "urgency": "home_care",
+      "core": [
+        "headache"
+      ],
+      "optional": [
+        "light_sensitivity",
+        "nausea",
+        "dizziness",
+        "fatigue"
+      ],
+      "meds": [
+        "paracetamol",
+        "ibuprofen"
+      ],
+      "advice": {
+        "en": "Rest in a quiet dark room, drink water, and avoid skipping meals.",
+        "hi": "शांत, अँधेरे कमरे में आराम करें, पानी पिएं और खाना न छोड़ें।"
+      },
+      "see_doctor_if": {
+        "en": "It is the worst headache of your life, follows a head injury, or comes with stiff neck, fever or weakness.",
+        "hi": "ज़िंदगी का सबसे तेज़ सिरदर्द हो, सिर की चोट के बाद हो, या गर्दन अकड़न, बुखार या कमज़ोरी साथ हो।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "muscle_strain",
+      "en": "Muscle strain / back pain",
+      "hi": "मांसपेशियों में खिंचाव / पीठ दर्द",
+      "urgency": "home_care",
+      "core": [
+        "back_pain",
+        "muscle_pain"
+      ],
+      "optional": [
+        "joint_pain",
+        "body_ache"
+      ],
+      "meds": [
+        "paracetamol",
+        "ibuprofen"
+      ],
+      "advice": {
+        "en": "Rest, apply a cold pack for the first day then a warm pack, and move gently.",
+        "hi": "आराम करें, पहले दिन ठंडी सिकाई फिर गर्म सिकाई करें और हल्का चलते-फिरते रहें।"
+      },
+      "see_doctor_if": {
+        "en": "There is numbness in legs, loss of bladder control, or pain after a fall or accident.",
+        "hi": "पैरों में सुन्नपन हो, पेशाब पर काबू न रहे, या गिरने/दुर्घटना के बाद दर्द हो।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "dental_pain",
+      "en": "Tooth pain",
+      "hi": "दांत का दर्द",
+      "urgency": "see_doctor",
+      "core": [
+        "toothache"
+      ],
+      "optional": [
+        "headache",
+        "ear_pain",
+        "fever"
+      ],
+      "meds": [
+        "paracetamol",
+        "ibuprofen"
+      ],
+      "advice": {
+        "en": "Rinse with warm salt water and avoid very hot or cold food.",
+        "hi": "गुनगुने नमक के पानी से कुल्ला करें और बहुत गर्म या ठंडा खाने से बचें।"
+      },
+      "see_doctor_if": {
+        "en": "See a dentist soon. Go urgently if there is facial swelling or fever.",
+        "hi": "जल्द दंत चिकित्सक को दिखाएं। चेहरे पर सूजन या बुखार हो तो तुरंत जाएं।"
+      },
+      "prior": 0.35
+    },
+    {
+      "id": "minor_burn",
+      "en": "Minor burn",
+      "hi": "हल्की जलन",
+      "urgency": "home_care",
+      "core": [
+        "burn_blisters",
+        "wound_pain"
+      ],
+      "optional": [
+        "itching"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Hold under cool running water for 20 minutes. Do not apply toothpaste, butter or ice. Cover loosely with a clean cloth.",
+        "hi": "20 मिनट तक ठंडे बहते पानी में रखें। टूथपेस्ट, मक्खन या बर्फ़ न लगाएं। साफ़ कपड़े से ढीला ढक दें।"
+      },
+      "see_doctor_if": {
+        "en": "Burn is larger than your palm, on face, hands or genitals, or has deep white/black skin.",
+        "hi": "जलन हथेली से बड़ी हो, चेहरे, हाथ या गुप्तांग पर हो, या त्वचा गहरी सफ़ेद/काली हो।"
+      },
+      "prior": 0.6
+    },
+    {
+      "id": "minor_cut",
+      "en": "Minor cut / scrape",
+      "hi": "छोटा कट / खरोंच",
+      "urgency": "home_care",
+      "core": [
+        "minor_bleeding",
+        "wound_pain"
+      ],
+      "optional": [],
+      "meds": [
+        "povidone"
+      ],
+      "advice": {
+        "en": "Press with clean cloth to stop bleeding, wash with clean water, apply antiseptic and cover.",
+        "hi": "साफ़ कपड़े से दबाकर खून रोकें, साफ़ पानी से धोएं, एंटीसेप्टिक लगाकर ढक दें।"
+      },
+      "see_doctor_if": {
+        "en": "Bleeding does not stop in 10 minutes, the cut is deep, or it is from a rusty object or animal bite.",
+        "hi": "10 मिनट में खून न रुके, कट गहरा हो, या जंग लगी चीज़ या जानवर के काटने से हो।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "mouth_ulcer",
+      "en": "Mouth ulcers",
+      "hi": "मुँह के छाले",
+      "urgency": "home_care",
+      "core": [
+        "mouth_ulcer"
+      ],
+      "optional": [
+        "painful_swallowing"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Rinse with warm salt water, avoid spicy food, and drink plenty of water.",
+        "hi": "गुनगुने नमक के पानी से कुल्ला करें, तीखा खाना न खाएं और खूब पानी पिएं।"
+      },
+      "see_doctor_if": {
+        "en": "Ulcers last more than 2 weeks or keep returning.",
+        "hi": "छाले 2 हफ़्ते से ज़्यादा रहें या बार-बार हों।"
+      },
+      "prior": 1.0
+    },
+    {
+      "id": "conjunctivitis",
+      "en": "Eye infection (red eye)",
+      "hi": "आँख का संक्रमण (आँख लाल होना)",
+      "urgency": "see_doctor",
+      "core": [
+        "eye_redness",
+        "eye_discharge"
+      ],
+      "optional": [
+        "itching",
+        "light_sensitivity"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Wash hands often, do not touch or rub the eye, and use a clean cloth for each wipe.",
+        "hi": "हाथ बार-बार धोएं, आँख को छुएं/रगड़ें नहीं और हर बार साफ़ कपड़े से पोंछें।"
+      },
+      "see_doctor_if": {
+        "en": "See a doctor within a day or two. Go urgently if vision is affected or there is severe pain.",
+        "hi": "एक-दो दिन में डॉक्टर को दिखाएं। नज़र पर असर या तेज़ दर्द हो तो तुरंत जाएं।"
+      },
+      "prior": 0.35
+    },
+    {
+      "id": "ear_infection",
+      "en": "Ear infection",
+      "hi": "कान का संक्रमण",
+      "urgency": "see_doctor",
+      "core": [
+        "ear_pain"
+      ],
+      "optional": [
+        "fever",
+        "headache"
+      ],
+      "meds": [
+        "paracetamol"
+      ],
+      "advice": {
+        "en": "Keep the ear dry and do not put oil or drops in without a doctor's advice.",
+        "hi": "कान सूखा रखें और डॉक्टर की सलाह के बिना तेल या ड्रॉप्स न डालें।"
+      },
+      "see_doctor_if": {
+        "en": "See a doctor within a day or two, sooner if there is discharge or high fever.",
+        "hi": "एक-दो दिन में डॉक्टर को दिखाएं; पानी/मवाद या तेज़ बुखार हो तो जल्दी।"
+      },
+      "prior": 0.35
+    },
+    {
+      "id": "uti",
+      "en": "Urinary infection (UTI)",
+      "hi": "पेशाब का संक्रमण (UTI)",
+      "urgency": "see_doctor",
+      "core": [
+        "burning_urination",
+        "frequent_urination"
+      ],
+      "optional": [
+        "stomach_pain",
+        "back_pain",
+        "fever"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Drink plenty of water. This usually needs a urine test and a doctor's prescription.",
+        "hi": "खूब पानी पिएं। इसमें आमतौर पर पेशाब की जाँच और डॉक्टर की दवा चाहिए।"
+      },
+      "see_doctor_if": {
+        "en": "See a doctor within a day. Go urgently if there is fever with back pain or blood in urine.",
+        "hi": "एक दिन में डॉक्टर को दिखाएं। पीठ दर्द के साथ बुखार या पेशाब में खून हो तो तुरंत।"
+      },
+      "prior": 0.35
+    },
+    {
+      "id": "wound_infection",
+      "en": "Possible wound infection",
+      "hi": "घाव में संक्रमण की आशंका",
+      "urgency": "see_doctor",
+      "core": [
+        "wound_redness_swelling",
+        "pus_from_wound",
+        "wound_pain"
+      ],
+      "optional": [
+        "fever"
+      ],
+      "meds": [
+        "paracetamol"
+      ],
+      "advice": {
+        "en": "Keep the wound clean and covered. Do not squeeze it.",
+        "hi": "घाव साफ़ और ढका रखें। उसे दबाएं नहीं।"
+      },
+      "see_doctor_if": {
+        "en": "See a doctor today. Go to emergency if redness spreads quickly or there is high fever.",
+        "hi": "आज ही डॉक्टर को दिखाएं। लाली तेज़ी से फैले या तेज़ बुखार हो तो इमरजेंसी में जाएं।"
+      },
+      "prior": 0.35
+    },
+    {
+      "id": "dengue",
+      "en": "Possible dengue",
+      "hi": "डेंगू की आशंका",
+      "urgency": "see_doctor",
+      "avoid_meds": [
+        "ibuprofen"
+      ],
+      "core": [
+        "high_fever",
+        "pain_behind_eyes",
+        "body_ache",
+        "joint_pain",
+        "fever"
+      ],
+      "optional": [
+        "skin_rash",
+        "headache",
+        "nausea",
+        "fatigue"
+      ],
+      "meds": [
+        "paracetamol",
+        "ors"
+      ],
+      "advice": {
+        "en": "Get a blood test (dengue NS1/platelets) today. Rest and drink plenty of fluids. Do NOT take ibuprofen, aspirin or diclofenac.",
+        "hi": "आज ही खून की जाँच (डेंगू NS1/प्लेटलेट) करवाएं। आराम करें, खूब तरल पिएं। आइबुप्रोफेन, एस्पिरिन या डाइक्लोफेनैक न लें।"
+      },
+      "see_doctor_if": {
+        "en": "Go to hospital at once if there is bleeding gums, black stool, severe belly pain, repeated vomiting or extreme weakness.",
+        "hi": "मसूड़ों से खून, काला मल, पेट में तेज़ दर्द, बार-बार उल्टी या बहुत कमज़ोरी हो तो तुरंत अस्पताल जाएं।"
+      },
+      "prior": 0.15
+    },
+    {
+      "id": "malaria",
+      "en": "Possible malaria",
+      "hi": "मलेरिया की आशंका",
+      "urgency": "see_doctor",
+      "avoid_meds": [
+        "ibuprofen"
+      ],
+      "core": [
+        "high_fever",
+        "chills",
+        "sweating",
+        "headache",
+        "fever"
+      ],
+      "optional": [
+        "vomiting",
+        "body_ache",
+        "fatigue",
+        "nausea"
+      ],
+      "meds": [
+        "paracetamol"
+      ],
+      "advice": {
+        "en": "Fever with shivering that comes and goes needs a malaria blood test today.",
+        "hi": "कंपकंपी के साथ आता-जाता बुखार हो तो आज ही मलेरिया की खून जाँच करवाएं।"
+      },
+      "see_doctor_if": {
+        "en": "Go to hospital at once if there is confusion, yellow eyes, or repeated vomiting.",
+        "hi": "भ्रम, आँखें पीली, या बार-बार उल्टी हो तो तुरंत अस्पताल जाएं।"
+      },
+      "prior": 0.15
+    },
+    {
+      "id": "typhoid",
+      "en": "Possible typhoid",
+      "hi": "टाइफाइड की आशंका",
+      "urgency": "see_doctor",
+      "avoid_meds": [
+        "ibuprofen"
+      ],
+      "core": [
+        "high_fever",
+        "stomach_pain",
+        "loss_of_appetite",
+        "fatigue",
+        "fever"
+      ],
+      "optional": [
+        "headache",
+        "constipation",
+        "diarrhea"
+      ],
+      "meds": [
+        "paracetamol",
+        "ors"
+      ],
+      "advice": {
+        "en": "Fever lasting several days with stomach pain needs a blood test and a doctor's treatment.",
+        "hi": "कई दिन का बुखार और पेट दर्द हो तो खून की जाँच और डॉक्टर का इलाज ज़रूरी है।"
+      },
+      "see_doctor_if": {
+        "en": "Go to hospital if there is severe belly pain, blood in stool or confusion.",
+        "hi": "पेट में तेज़ दर्द, मल में खून या भ्रम हो तो अस्पताल जाएं।"
+      },
+      "prior": 0.15
+    },
+    {
+      "id": "appendicitis",
+      "en": "Possible appendicitis",
+      "hi": "अपेंडिक्स की आशंका",
+      "urgency": "emergency",
+      "core": [
+        "right_lower_abdomen_pain",
+        "nausea",
+        "loss_of_appetite"
+      ],
+      "optional": [
+        "vomiting",
+        "fever",
+        "stomach_pain"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Go to a hospital now. Do not eat or drink, and do not take painkillers or laxatives.",
+        "hi": "अभी अस्पताल जाएं। कुछ खाएं-पिएं नहीं, दर्द की दवा या जुलाब न लें।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "heart_attack",
+      "en": "Possible heart attack",
+      "hi": "हार्ट अटैक की आशंका",
+      "urgency": "emergency",
+      "core": [
+        "chest_pain",
+        "sweating",
+        "arm_or_jaw_pain",
+        "breathlessness"
+      ],
+      "optional": [
+        "nausea",
+        "cold_clammy_skin",
+        "dizziness",
+        "palpitations"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Call 108/112 now. Sit the person down and keep them calm. If they are not allergic and have no bleeding problem, a doctor may advise chewing one aspirin; follow the emergency operator.",
+        "hi": "अभी 108/112 पर कॉल करें। व्यक्ति को बिठाकर शांत रखें। आगे की सलाह इमरजेंसी ऑपरेटर की मानें।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "stroke",
+      "en": "Possible stroke",
+      "hi": "स्ट्रोक (लकवा) की आशंका",
+      "urgency": "emergency",
+      "core": [
+        "weakness_one_side",
+        "facial_droop",
+        "slurred_speech"
+      ],
+      "optional": [
+        "confusion",
+        "headache",
+        "vision_blur",
+        "dizziness"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Call 108/112 now and note the time symptoms began. Give nothing to eat or drink.",
+        "hi": "अभी 108/112 पर कॉल करें और लक्षण शुरू होने का समय नोट करें। कुछ खाने-पीने को न दें।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "anaphylaxis",
+      "en": "Severe allergic reaction",
+      "hi": "गंभीर एलर्जी प्रतिक्रिया",
+      "urgency": "emergency",
+      "core": [
+        "swelling_face_lips",
+        "hives",
+        "breathlessness"
+      ],
+      "optional": [
+        "wheezing",
+        "dizziness",
+        "itching",
+        "vomiting"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Call 108/112 now. Use an adrenaline auto-injector if the person has one. Keep them lying down with legs raised.",
+        "hi": "अभी 108/112 पर कॉल करें। अगर एड्रेनालिन इंजेक्शन है तो लगाएं। व्यक्ति को पैर ऊपर करके लिटाएं।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "asthma_attack",
+      "en": "Severe breathing attack (asthma)",
+      "hi": "साँस का गंभीर दौरा (दमा)",
+      "urgency": "emergency",
+      "core": [
+        "breathlessness",
+        "wheezing"
+      ],
+      "optional": [
+        "cough",
+        "chest_pain"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Sit upright. Use the person's own reliever inhaler if they have one. Call 108/112 if it does not ease quickly.",
+        "hi": "सीधा बिठाएं। अगर व्यक्ति का अपना इन्हेलर है तो इस्तेमाल करवाएं। जल्दी आराम न मिले तो 108/112 पर कॉल करें।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "heat_stroke",
+      "en": "Possible heat stroke",
+      "hi": "लू लगना (हीट स्ट्रोक) की आशंका",
+      "urgency": "emergency",
+      "core": [
+        "hot_dry_skin",
+        "high_fever",
+        "confusion",
+        "fever"
+      ],
+      "optional": [
+        "headache",
+        "dizziness",
+        "nausea",
+        "fainting"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Call 108/112. Move to shade, remove extra clothes, and cool the body with wet cloths and fanning.",
+        "hi": "108/112 पर कॉल करें। छाँव में ले जाएं, अतिरिक्त कपड़े हटाएं और गीले कपड़े व पंखे से शरीर ठंडा करें।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "meningitis",
+      "en": "Possible meningitis",
+      "hi": "मस्तिष्क ज्वर (मेनिनजाइटिस) की आशंका",
+      "urgency": "emergency",
+      "core": [
+        "high_fever",
+        "stiff_neck",
+        "headache",
+        "light_sensitivity",
+        "fever"
+      ],
+      "optional": [
+        "vomiting",
+        "confusion",
+        "skin_rash"
+      ],
+      "meds": [],
+      "advice": {
+        "en": "Go to a hospital now. This can become life-threatening within hours.",
+        "hi": "अभी अस्पताल जाएं। यह कुछ घंटों में जानलेवा हो सकता है।"
+      },
+      "see_doctor_if": {
+        "en": "This needs emergency care.",
+        "hi": "इसमें तुरंत इमरजेंसी इलाज चाहिए।"
+      },
+      "prior": 0.04
+    },
+    {
+      "id": "chest_infection",
+      "en": "Chest infection (bronchitis / pneumonia)",
+      "hi": "छाती का संक्रमण (ब्रोंकाइटिस / निमोनिया)",
+      "urgency": "see_doctor",
+      "prior": 0.3,
+      "core": [
+        "wet_cough",
+        "fever",
+        "fatigue"
+      ],
+      "optional": [
+        "high_fever",
+        "chills",
+        "chest_pain",
+        "body_ache",
+        "breathlessness"
+      ],
+      "meds": [
+        "paracetamol"
+      ],
+      "avoid_meds": [],
+      "advice": {
+        "en": "Rest, drink warm fluids, and do not smoke. A cough with fever and phlegm that lasts more than 2-3 days needs a doctor's check, often with a chest X-ray.",
+        "hi": "आराम करें, गर्म तरल पिएं और धूम्रपान न करें। बलगम और बुखार वाली खांसी 2-3 दिन से ज़्यादा रहे तो डॉक्टर से जाँच (अक्सर छाती का एक्स-रे) करवाएं।"
+      },
+      "see_doctor_if": {
+        "en": "Go to a hospital at once if breathing is difficult, lips turn bluish, there is chest pain, or confusion. Children and elderly people should be seen the same day.",
+        "hi": "साँस लेने में तकलीफ़, होंठ नीले पड़ना, सीने में दर्द या भ्रम हो तो तुरंत अस्पताल जाएं। बच्चों और बुज़ुर्गों को उसी दिन दिखाएं।"
+      }
+    }
+  ],
+  "_prior_note": "prior = how common the condition is, relative to the others (1.0 = very common). Rare serious conditions get a low prior so one vague symptom does not rank them first; the red-flag rules still send those to emergency care.",
+  "coverage_min": 0.6,
+  "symptom_notes": {
+    "vision_blur": {
+      "en": "Sudden blurring or loss of vision can be an emergency (for example stroke or an eye emergency). Go to a hospital now if it came on suddenly, or comes with eye pain, headache, nausea, weakness or trouble speaking. Otherwise see an eye doctor soon.",
+      "hi": "अचानक धुंधला दिखना या नज़र जाना इमरजेंसी हो सकती है (जैसे स्ट्रोक या आँख की इमरजेंसी)। अगर अचानक हुआ हो, या आँख में दर्द, सिरदर्द, मतली, कमज़ोरी या बोलने में तकलीफ़ साथ हो तो अभी अस्पताल जाएं। वरना जल्द आँखों के डॉक्टर को दिखाएं।"
+    },
+    "palpitations": {
+      "en": "A racing heartbeat together with chest pain, trouble breathing, dizziness or fainting needs emergency care (call 108/112). If it keeps happening, see a doctor for a heart check (ECG).",
+      "hi": "तेज़ धड़कन के साथ सीने में दर्द, साँस की तकलीफ़, चक्कर या बेहोशी हो तो इमरजेंसी है (108/112 पर कॉल करें)। बार-बार हो तो दिल की जाँच (ECG) के लिए डॉक्टर को दिखाएं।"
+    }
+  },
+  "out_of_scope_hints": [
+    {
+      "symptoms": [
+        "vision_blur",
+        "pain_behind_eyes",
+        "eye_redness",
+        "eye_discharge",
+        "light_sensitivity"
+      ],
+      "en": "Eye problems are not covered well by this app. Please see an eye doctor (ophthalmologist). If the vision change is sudden or painful, go to a hospital the same day.",
+      "hi": "इस ऐप में आँखों की समस्याएँ ठीक से शामिल नहीं हैं। कृपया आँखों के डॉक्टर को दिखाएं। अगर नज़र में बदलाव अचानक या दर्द के साथ हो तो उसी दिन अस्पताल जाएं।"
+    }
+  ],
+  "min_probability": 0.1
+}

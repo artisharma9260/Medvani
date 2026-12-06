@@ -1,29 +1,72 @@
 // src/services/speechService.js
-import { APP_DEFAULTS } from '../config/emergencyConfig';
+import { LANGUAGES } from '../i18n/translations';
 
 class TextToSpeechEngine {
   constructor() {
     this.synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
     this.selectedVoice = null;
     this.isRapidMode = false;
-    this.onEndCallback = null;
+    this.langCode = 'hi'; // default
+    this.listeners = new Set();
     this.initVoice();
   }
 
+  // Set language from app language code (en/hi/mr/te)
+  setLanguage(langCode) {
+    this.langCode = langCode;
+    this.initVoice();
+  }
+
+  getTtsLang() {
+    const lang = LANGUAGES.find((l) => l.code === this.langCode);
+    return lang ? lang.ttsLang : 'hi-IN';
+  }
+
+  // Load a feminine voice for the selected language
   initVoice() {
     if (!this.synth) return;
 
     const loadVoices = () => {
       const voices = this.synth.getVoices();
-      // Look for Hindi voice first, or English Indian voice
-      const hindiVoice = voices.find(
-        (v) => v.lang === 'hi-IN' || v.lang.includes('hi') || v.lang.includes('Hindi')
-      );
-      const indianEngVoice = voices.find(
-        (v) => v.lang === 'en-IN' || v.name.includes('India')
+      const ttsLang = this.getTtsLang();
+
+      // Try to find a female voice first (name heuristics)
+      const feminineKeywords = ['female', 'woman', 'priya', 'lekha', 'heera', 'heami',
+        'veena', 'kalpana', 'zira', 'google hindi female', 'google',
+        'meera', 'aditi', 'sunita', 'sangita'];
+
+      // 1. Female voice in target language
+      let pick = voices.find((v) =>
+        v.lang === ttsLang &&
+        feminineKeywords.some((kw) => v.name.toLowerCase().includes(kw))
       );
 
-      this.selectedVoice = hindiVoice || indianEngVoice || voices[0] || null;
+      // 2. Any voice in target language
+      if (!pick) {
+        pick = voices.find((v) => v.lang === ttsLang);
+      }
+
+      // 3. Base language match (e.g. 'hi' for hi-IN)
+      if (!pick) {
+        const base = ttsLang.split('-')[0];
+        pick = voices.find((v) => v.lang.startsWith(base));
+      }
+
+      // 4. English Indian female fallback
+      if (!pick) {
+        pick = voices.find((v) =>
+          (v.lang === 'en-IN' || v.lang === 'en-US') &&
+          feminineKeywords.some((kw) => v.name.toLowerCase().includes(kw))
+        );
+      }
+
+      // 5. Any voice
+      if (!pick && voices.length > 0) {
+        pick = voices[0];
+      }
+
+      this.selectedVoice = pick || null;
+      this.listeners.forEach((cb) => cb());
     };
 
     loadVoices();
@@ -32,47 +75,59 @@ class TextToSpeechEngine {
     }
   }
 
+  // Lets the UI react when the voice list finishes loading or the language changes
+  subscribe(callback) {
+    this.listeners.add(callback);
+    return () => this.listeners.delete(callback);
+  }
+
+  // 'local'        -> a voice for this language is installed on the phone (works offline)
+  // 'online-only'  -> the voice for this language needs internet
+  // 'none'         -> no matching voice was found
+  // 'unsupported'  -> this browser has no speech support
+  getVoiceStatus() {
+    if (!this.synth) return 'unsupported';
+    const voice = this.selectedVoice;
+    if (!voice) return 'none';
+    const wanted = this.getTtsLang().split('-')[0].toLowerCase();
+    if (!voice.lang.toLowerCase().startsWith(wanted)) return 'none';
+    return voice.localService ? 'local' : 'online-only';
+  }
+
   setMode(rapid) {
     this.isRapidMode = rapid;
   }
 
-  speak(textHi, rapidTextHi = null, onEnd = null) {
+  speak(fullText, rapidText = null, onEnd = null) {
     if (!this.synth) {
-      console.warn('Web Speech API not supported in this browser environment.');
+      console.warn('Web Speech API not supported.');
       if (onEnd) onEnd();
       return;
     }
 
-    // Cancel any ongoing speech instantly
     this.synth.cancel();
 
-    const textToSpeak = (this.isRapidMode && rapidTextHi) ? rapidTextHi : textHi;
+    const textToSpeak = this.isRapidMode && rapidText ? rapidText : fullText;
     const utterance = new SpeechSynthesisUtterance(textToSpeak);
-    
-    utterance.lang = APP_DEFAULTS.language; // 'hi-IN'
-    utterance.rate = this.isRapidMode ? 1.25 : APP_DEFAULTS.voiceRate;
-    utterance.pitch = APP_DEFAULTS.voicePitch;
+
+    utterance.lang = this.getTtsLang();
+    utterance.rate = this.isRapidMode ? 1.2 : 0.95;
+    // Slightly higher pitch for a feminine sound
+    utterance.pitch = 1.25;
+    utterance.volume = 1;
 
     if (this.selectedVoice) {
       utterance.voice = this.selectedVoice;
     }
 
-    utterance.onend = () => {
-      if (onEnd) onEnd();
-    };
-
-    utterance.onerror = (e) => {
-      console.warn('Speech synthesis notice:', e);
-      if (onEnd) onEnd();
-    };
+    utterance.onend = () => { if (onEnd) onEnd(); };
+    utterance.onerror = () => { if (onEnd) onEnd(); };
 
     this.synth.speak(utterance);
   }
 
   stop() {
-    if (this.synth) {
-      this.synth.cancel();
-    }
+    if (this.synth) this.synth.cancel();
   }
 
   isSpeaking() {

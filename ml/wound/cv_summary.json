@@ -1,0 +1,1 @@
+{"classes": ["abrasion", "bruise", "burn", "cut_laceration", "diabetic_ulcer", "normal_skin", "pressure_ulcer", "surgical_wound", "venous_ulcer"], "C": 10, "cv_accuracy": 0.7230955259975816, "cv_balanced_accuracy": 0.7335495347564314}

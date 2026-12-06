@@ -1,70 +1,92 @@
 // src/App.jsx
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { useLang } from './i18n/LanguageContext';
+import { ttsEngine } from './services/speechService';
 import Navbar from './components/Navbar';
 import EmergencyVoicePlayer from './components/EmergencyVoicePlayer';
 import MedicalIDForm from './components/MedicalIDForm';
 import MedicineScanner from './components/MedicineScanner';
 import HospitalDirectory from './components/HospitalDirectory';
+import SymptomChecker from './components/SymptomChecker';
+import WoundChecker from './components/WoundChecker';
 import SupervisorPitchModal from './components/SupervisorPitchModal';
-import { AlertTriangle, Phone, X, ShieldAlert, HeartPulse } from 'lucide-react';
+import LanguageSelector from './components/LanguageSelector';
+import { AlertTriangle, Phone, X, HeartPulse } from 'lucide-react';
 import './App.css';
 
 export default function App() {
+  const { translate, showSelector, langCode } = useLang();
   const [activeTab, setActiveTab] = useState('audio');
   const [showPitchModal, setShowPitchModal] = useState(false);
   const [showSosModal, setShowSosModal] = useState(false);
+  const [showDisclaimer, setShowDisclaimer] = useState(() => {
+    try { return localStorage.getItem('medvani_disclaimer_seen') !== '1'; } catch { return true; }
+  });
 
-  const handleQuickSOS = () => {
-    setShowSosModal(true);
+  const dismissDisclaimer = () => {
+    try { localStorage.setItem('medvani_disclaimer_seen', '1'); } catch { /* storage unavailable */ }
+    setShowDisclaimer(false);
   };
+
+  // Sync TTS engine language whenever langCode changes
+  useEffect(() => {
+    ttsEngine.setLanguage(langCode);
+  }, [langCode]);
+
+  if (showSelector) {
+    return <LanguageSelector />;
+  }
 
   return (
     <div className="app-container">
-      {/* Top Navigation Bar */}
       <Navbar
         activeTab={activeTab}
         setActiveTab={setActiveTab}
         onOpenPitch={() => setShowPitchModal(true)}
-        onQuickSOS={handleQuickSOS}
+        onQuickSOS={() => setShowSosModal(true)}
       />
 
-      {/* Main Tab Content */}
+      {showDisclaimer && (
+        <div className="disclaimer-banner" role="note">
+          <AlertTriangle size={16} />
+          <span>{translate('disclaimerText')}</span>
+          <button onClick={dismissDisclaimer}>{translate('disclaimerDismiss')}</button>
+        </div>
+      )}
+
       <main className="main-content">
         {activeTab === 'audio' && <EmergencyVoicePlayer />}
         {activeTab === 'medical-id' && <MedicalIDForm />}
         {activeTab === 'ocr' && <MedicineScanner />}
         {activeTab === 'hospitals' && <HospitalDirectory />}
+        {activeTab === 'symptoms' && <SymptomChecker />}
+        {activeTab === 'wound' && <WoundChecker />}
       </main>
 
-      {/* Footer */}
       <footer className="app-footer">
         <div className="footer-content">
           <div className="footer-brand">
-            <HeartPulse size={18} className="footer-icon" />
-            <span><strong>MedVani Engine</strong> — Offline-First Emergency Response & Medicine Parsing</span>
+            <HeartPulse size={16} className="footer-icon" />
+            <span>{translate('footerBrand')}</span>
           </div>
-          <p className="footer-note">Designed for zero-network emergency readiness & first responders across India.</p>
+          <p className="footer-note">{translate('footerNote')}</p>
         </div>
       </footer>
 
-      {/* Supervisor Presentation Overview Modal */}
-      {showPitchModal && (
-        <SupervisorPitchModal onClose={() => setShowPitchModal(false)} />
-      )}
+      {showPitchModal && <SupervisorPitchModal onClose={() => setShowPitchModal(false)} />}
 
-      {/* Quick Emergency SOS Modal */}
       {showSosModal && (
         <div className="modal-overlay" onClick={() => setShowSosModal(false)}>
           <div className="modal-content sos-modal" onClick={(e) => e.stopPropagation()}>
-            <div className="modal-header sos-modal-header">
+            <div className="modal-header">
               <div className="modal-title">
-                <AlertTriangle className="sos-alert-icon" size={28} />
+                <AlertTriangle className="sos-alert-icon" size={22} />
                 <div>
-                  <h3>🚨 आपातकालीन SOS डायल (Emergency Alert)</h3>
-                  <p>तत्काल चिकित्सा सहायता के लिए डायल करें</p>
+                  <h3>{translate('sosModalTitle')}</h3>
+                  <p>{translate('sosModalSub')}</p>
                 </div>
               </div>
-              <button className="close-btn" onClick={() => setShowSosModal(false)}><X size={20} /></button>
+              <button className="close-btn" onClick={() => setShowSosModal(false)}><X size={18} /></button>
             </div>
 
             <div className="modal-body">
@@ -72,26 +94,24 @@ export default function App() {
                 <a href="tel:112" className="sos-dial-card emergency-112">
                   <span className="sos-number">112</span>
                   <div className="sos-label">
-                    <strong>राष्ट्रीय आपातकालीन हेल्पलाइन</strong>
-                    <span>National Emergency Hotline (Police / Ambulance / Fire)</span>
+                    <strong>National Emergency</strong>
+                    <span>Police / Ambulance / Fire</span>
                   </div>
                   <Phone className="dial-icon" />
                 </a>
-
                 <a href="tel:108" className="sos-dial-card emergency-108">
                   <span className="sos-number">108</span>
                   <div className="sos-label">
-                    <strong>आपातकालीन एम्बुलेंस (Ambulance)</strong>
-                    <span>State Free Emergency Medical Service</span>
+                    <strong>Free Ambulance</strong>
+                    <span>Emergency Medical Service</span>
                   </div>
                   <Phone className="dial-icon" />
                 </a>
-
                 <a href="tel:102" className="sos-dial-card emergency-102">
                   <span className="sos-number">102</span>
                   <div className="sos-label">
-                    <strong>मातृ एवं शिशु एम्बुलेंस</strong>
-                    <span>Pregnancy & Neonatal Emergency Express</span>
+                    <strong>Pregnancy Ambulance</strong>
+                    <span>Maternal & Infant Emergency</span>
                   </div>
                   <Phone className="dial-icon" />
                 </a>
@@ -100,7 +120,7 @@ export default function App() {
 
             <div className="modal-footer">
               <button className="close-sos-btn" onClick={() => setShowSosModal(false)}>
-                बंद करें (Close)
+                {translate('closeBtn')}
               </button>
             </div>
           </div>
